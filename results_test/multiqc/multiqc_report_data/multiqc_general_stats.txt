@@ -1,0 +1,7 @@
+Sample	featureCounts_mqc-generalstats-featurecounts-percent_assigned	featureCounts_mqc-generalstats-featurecounts-Assigned	STAR_mqc-generalstats-star-uniquely_mapped_percent	STAR_mqc-generalstats-star-uniquely_mapped	FastQC_mqc-generalstats-fastqc-percent_duplicates	FastQC_mqc-generalstats-fastqc-percent_gc	FastQC_mqc-generalstats-fastqc-avg_sequence_length	FastQC_mqc-generalstats-fastqc-median_sequence_length	FastQC_mqc-generalstats-fastqc-percent_fails	FastQC_mqc-generalstats-fastqc-total_sequences
+control_rep1	100.0	5348	100.0	5348.0	20.755422587883317	49.0	75.0	75	20.0	5348.0
+control_rep2	99.93022850165707	5729	99.97	5729.0	22.631303437445467	49.0	75.0	75	20.0	5731.0
+control_rep3	99.92682034394437	5462	99.96	5462.0	21.486090775988288	49.0	75.0	75	20.0	5464.0
+salt_stress_rep1	99.9639379733141	5544	99.98	5544.0	20.95581605049594	49.0	75.0	75	20.0	5545.0
+salt_stress_rep2	100.0	5499	100.0	5499.0	20.93107837788689	49.0	75.0	75	20.0	5499.0
+salt_stress_rep3	99.96267263904441	5356	99.98	5356.0	20.720552548067957	49.0	75.0	75	20.0	5357.0

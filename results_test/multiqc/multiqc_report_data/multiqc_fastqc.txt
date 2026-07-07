@@ -1,0 +1,7 @@
+Sample	Filename	File type	Encoding	Total Sequences	Total Bases	Sequences flagged as poor quality	Sequence length	%GC	total_deduplicated_percentage	avg_sequence_length	median_sequence_length	basic_statistics	per_base_sequence_quality	per_sequence_quality_scores	per_base_sequence_content	per_sequence_gc_content	per_base_n_content	sequence_length_distribution	sequence_duplication_levels	overrepresented_sequences	adapter_content
+control_rep1	control_rep1.fastq.gz	Conventional base calls	Illumina 1.5	5348.0	401.1 kbp	0.0	75.0	49.0	79.24457741211668	75.0	75	pass	fail	fail	pass	pass	pass	pass	pass	warn	pass
+control_rep2	control_rep2.fastq.gz	Conventional base calls	Illumina 1.5	5731.0	429.8 kbp	0.0	75.0	49.0	77.36869656255453	75.0	75	pass	fail	fail	pass	pass	pass	pass	pass	warn	pass
+control_rep3	control_rep3.fastq.gz	Conventional base calls	Illumina 1.5	5464.0	409.8 kbp	0.0	75.0	49.0	78.51390922401171	75.0	75	pass	fail	fail	pass	warn	pass	pass	pass	pass	pass
+salt_stress_rep1	salt_stress_rep1.fastq.gz	Conventional base calls	Illumina 1.5	5545.0	415.8 kbp	0.0	75.0	49.0	79.04418394950406	75.0	75	pass	fail	fail	pass	pass	pass	pass	pass	pass	pass
+salt_stress_rep2	salt_stress_rep2.fastq.gz	Conventional base calls	Illumina 1.5	5499.0	412.4 kbp	0.0	75.0	49.0	79.06892162211311	75.0	75	pass	fail	fail	pass	pass	pass	pass	pass	pass	pass
+salt_stress_rep3	salt_stress_rep3.fastq.gz	Conventional base calls	Illumina 1.5	5357.0	401.7 kbp	0.0	75.0	49.0	79.27944745193204	75.0	75	pass	fail	fail	pass	pass	pass	pass	pass	warn	pass

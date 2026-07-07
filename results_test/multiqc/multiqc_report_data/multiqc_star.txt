@@ -1,0 +1,7 @@
+Sample	total_reads	avg_input_read_length	uniquely_mapped	uniquely_mapped_percent	avg_mapped_read_length	num_splices	num_annotated_splices	num_GTAG_splices	num_GCAG_splices	num_ATAC_splices	num_noncanonical_splices	mismatch_rate	deletion_rate	deletion_length	insertion_rate	insertion_length	multimapped	multimapped_percent	multimapped_toomany	multimapped_toomany_percent	unmapped_mismatches_percent	unmapped_tooshort_percent	unmapped_other_percent	unmapped_mismatches	unmapped_tooshort	unmapped_other
+control_rep1	5348.0	75.0	5348.0	100.0	74.98	0.0	0.0	0.0	0.0	0.0	0.0	0.29	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0	0	0
+control_rep2	5731.0	75.0	5729.0	99.97	74.98	0.0	0.0	0.0	0.0	0.0	0.0	0.3	0.0	0.0	0.0	0.0	2.0	0.03	0.0	0.0	0.0	0.0	0.0	0	0	0
+control_rep3	5464.0	75.0	5462.0	99.96	74.99	0.0	0.0	0.0	0.0	0.0	0.0	0.27	0.0	0.0	0.0	0.0	2.0	0.04	0.0	0.0	0.0	0.0	0.0	0	0	0
+salt_stress_rep1	5545.0	75.0	5544.0	99.98	74.98	0.0	0.0	0.0	0.0	0.0	0.0	0.28	0.0	0.0	0.0	0.0	1.0	0.02	0.0	0.0	0.0	0.0	0.0	0	0	0
+salt_stress_rep2	5499.0	75.0	5499.0	100.0	74.98	0.0	0.0	0.0	0.0	0.0	0.0	0.29	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0	0	0
+salt_stress_rep3	5357.0	75.0	5356.0	99.98	74.98	0.0	0.0	0.0	0.0	0.0	0.0	0.29	0.0	0.0	0.0	0.0	1.0	0.02	0.0	0.0	0.0	0.0	0.0	0	0	0

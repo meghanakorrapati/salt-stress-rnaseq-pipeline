@@ -1,0 +1,139 @@
+{
+  "contrast": "salt_stress_vs_control",
+  "genes": {
+    "SOS1": {
+      "baseMean_control": 150,
+      "baseMean_salt_stress": 900,
+      "expected_direction": "up",
+      "expected_significant": true
+    },
+    "HKT1": {
+      "baseMean_control": 900,
+      "baseMean_salt_stress": 120,
+      "expected_direction": "down",
+      "expected_significant": true
+    },
+    "RD29A": {
+      "baseMean_control": 400,
+      "baseMean_salt_stress": 400,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "ACT2": {
+      "baseMean_control": 600,
+      "baseMean_salt_stress": 600,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "GAPDH": {
+      "baseMean_control": 750,
+      "baseMean_salt_stress": 750,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "UBQ10": {
+      "baseMean_control": 300,
+      "baseMean_salt_stress": 300,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "EF1A": {
+      "baseMean_control": 850,
+      "baseMean_salt_stress": 850,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "TUB4": {
+      "baseMean_control": 500,
+      "baseMean_salt_stress": 500,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "PP2A": {
+      "baseMean_control": 650,
+      "baseMean_salt_stress": 650,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    },
+    "RBCS": {
+      "baseMean_control": 450,
+      "baseMean_salt_stress": 450,
+      "expected_direction": "no_change",
+      "expected_significant": false
+    }
+  },
+  "simulated_read_counts": {
+    "control_rep1": {
+      "SOS1": 158,
+      "HKT1": 896,
+      "RD29A": 349,
+      "ACT2": 588,
+      "GAPDH": 674,
+      "UBQ10": 288,
+      "EF1A": 823,
+      "TUB4": 477,
+      "PP2A": 642,
+      "RBCS": 453
+    },
+    "control_rep2": {
+      "SOS1": 133,
+      "HKT1": 1016,
+      "RD29A": 398,
+      "ACT2": 576,
+      "GAPDH": 775,
+      "UBQ10": 269,
+      "EF1A": 968,
+      "TUB4": 518,
+      "PP2A": 583,
+      "RBCS": 495
+    },
+    "control_rep3": {
+      "SOS1": 160,
+      "HKT1": 849,
+      "RD29A": 344,
+      "ACT2": 596,
+      "GAPDH": 852,
+      "UBQ10": 340,
+      "EF1A": 730,
+      "TUB4": 481,
+      "PP2A": 704,
+      "RBCS": 408
+    },
+    "salt_stress_rep1": {
+      "SOS1": 785,
+      "HKT1": 115,
+      "RD29A": 458,
+      "ACT2": 601,
+      "GAPDH": 668,
+      "UBQ10": 259,
+      "EF1A": 930,
+      "TUB4": 555,
+      "PP2A": 679,
+      "RBCS": 495
+    },
+    "salt_stress_rep2": {
+      "SOS1": 996,
+      "HKT1": 109,
+      "RD29A": 350,
+      "ACT2": 511,
+      "GAPDH": 745,
+      "UBQ10": 255,
+      "EF1A": 917,
+      "TUB4": 492,
+      "PP2A": 719,
+      "RBCS": 405
+    },
+    "salt_stress_rep3": {
+      "SOS1": 890,
+      "HKT1": 121,
+      "RD29A": 391,
+      "ACT2": 545,
+      "GAPDH": 842,
+      "UBQ10": 270,
+      "EF1A": 730,
+      "TUB4": 458,
+      "PP2A": 599,
+      "RBCS": 511
+    }
+  }
+}

@@ -1,0 +1,7 @@
+sample,condition,fastq_1
+control_rep1,control,fastq/control_rep1.fastq.gz
+control_rep2,control,fastq/control_rep2.fastq.gz
+control_rep3,control,fastq/control_rep3.fastq.gz
+salt_stress_rep1,salt_stress,fastq/salt_stress_rep1.fastq.gz
+salt_stress_rep2,salt_stress,fastq/salt_stress_rep2.fastq.gz
+salt_stress_rep3,salt_stress,fastq/salt_stress_rep3.fastq.gz

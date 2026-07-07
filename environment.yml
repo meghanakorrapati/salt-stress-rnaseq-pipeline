@@ -1,0 +1,20 @@
+name: rnaseq-de
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - fastqc=0.12.1
+  - star=2.7.11b
+  - subread=2.0.6      # provides featureCounts
+  - samtools=1.19.2
+  - multiqc=1.21
+  - r-base=4.3.3
+  - jq
+  - bioconductor-deseq2=1.42.0
+  - bioconductor-genomeinfodbdata
+  - r-optparse=1.7.5
+  - r-ggplot2=3.5.0
+  - r-pheatmap=1.0.12
+  - r-rcolorbrewer=1.1_3

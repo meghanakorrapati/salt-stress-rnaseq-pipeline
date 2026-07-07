@@ -1,0 +1,19 @@
+### /home/meghana/nf-work/conda/env-a3386dc590b29f08de5eb102140151bf/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 2   --genomeDir star_index   --genomeFastaFiles genome.fa      --genomeSAindexNbases 5   --sjdbGTFfile annotation.gtf   --sjdbOverhang 74
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	genome.fa 
+genomeSAindexNbases	5
+genomeChrBinNbits	18
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	74
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	annotation.gtf
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	2621440 80441

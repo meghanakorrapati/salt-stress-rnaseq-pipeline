@@ -1,0 +1,29 @@
+[2026-07-06 20:31:45,660] multiqc                                            [DEBUG  ]  This is MultiQC v1.21
+[2026-07-06 20:31:45,660] multiqc                                            [DEBUG  ]  Command used: /home/meghana/nf-work/conda/env-a3386dc590b29f08de5eb102140151bf/bin/multiqc . --filename multiqc_report.html
+[2026-07-06 20:31:46,256] multiqc                                            [WARNING]  MultiQC Version v1.35 now available!
+[2026-07-06 20:31:46,257] multiqc                                            [DEBUG  ]  Latest MultiQC version is v1.35, released 2026-05-13
+[2026-07-06 20:31:46,257] multiqc                                            [DEBUG  ]  Working dir : /home/meghana/nf-work/bd/55d98e21154516c1028ac76b93770a
+[2026-07-06 20:31:46,257] multiqc                                            [DEBUG  ]  Template    : default
+[2026-07-06 20:31:46,257] multiqc                                            [DEBUG  ]  Running Python 3.11.9 | packaged by conda-forge | (main, Apr 19 2024, 18:36:13) [GCC 12.3.0]
+[2026-07-06 20:31:46,258] multiqc                                            [DEBUG  ]  Analysing modules: custom_content, ccs, ngsderive, purple, conpair, isoseq, lima, peddy, somalier, methylqa, mosdepth, phantompeakqualtools, qualimap, bamdst, preseq, hifiasm, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, sambamba, gopeaks, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featureCounts, fgbio, dragen, dragen_fastqc, dedup, pbmarkdup, damageprofiler, mapdamage, biobambam2, jcvi, mtnucratio, picard, vep, bakta, prokka, qc3C, nanostat, samblaster, samtools, sexdeterrmine, seqera_cli, eigenstratdatabasetools, bamtools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, umitools, truvari, megahit, bbmap, bismark, biscuit, diamond, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, cellranger, snpsplit, odgi, pangolin, nextclade, freyja, humid, kat, leehom, librarian, nonpareil, adapterRemoval, bbduk, clipandmerge, cutadapt, flexbar, sourmash, kaiju, bracken, kraken, malt, motus, trimmomatic, sickle, skewer, sortmerna, biobloomtools, fastq_screen, afterqc, fastp, fastqc, filtlong, prinseqplusplus, pychopper, porechop, pycoqc, minionqc, anglerfish, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap, spaceranger, xenome, xengsort, metaphlan, seqwho
+[2026-07-06 20:31:46,258] multiqc                                            [DEBUG  ]  Using temporary directory for creating report: /tmp/tmp2nkg9m9a
+[2026-07-06 20:31:46,261] multiqc                                            [INFO   ]  Search path : /home/meghana/nf-work/bd/55d98e21154516c1028ac76b93770a
+[2026-07-06 20:31:46,443] multiqc                                            [DEBUG  ]  Summary of files that were skipped by the search: [skipped_module_specific_max_filesize: 84] // [skipped_no_match: 13]
+[2026-07-06 20:31:46,581] multiqc                                            [DEBUG  ]  No samples found: custom_content
+[2026-07-06 20:31:46,585] multiqc.modules.featureCounts.feature_counts       [INFO   ]  Found 6 reports
+[2026-07-06 20:31:46,586] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_featureCounts.txt
+[2026-07-06 20:31:46,678] multiqc.modules.star.star                          [INFO   ]  Found 6 reports
+[2026-07-06 20:31:46,678] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_star.txt
+[2026-07-06 20:31:46,734] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 6 reports
+[2026-07-06 20:31:46,735] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_fastqc.txt
+[2026-07-06 20:31:46,806] multiqc.plots.plotly.heatmap                       [DEBUG  ]  Heatmap size: 450x360, px per element: 45.00x60.00
+[2026-07-06 20:31:46,814] multiqc.utils.software_versions                    [DEBUG  ]  Reading software versions from config.software_versions
+[2026-07-06 20:31:46,815] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_software_versions.txt
+[2026-07-06 20:31:46,832] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_general_stats.txt
+[2026-07-06 20:31:46,833] multiqc                                            [DEBUG  ]  Compressing plot data
+[2026-07-06 20:31:46,915] multiqc.utils.util_functions                       [DEBUG  ]  Wrote data file multiqc_data.json
+[2026-07-06 20:31:46,915] multiqc                                            [INFO   ]  Report      : multiqc_report.html
+[2026-07-06 20:31:46,915] multiqc                                            [INFO   ]  Data        : multiqc_report_data
+[2026-07-06 20:31:46,915] multiqc                                            [DEBUG  ]  Moving data file from '/tmp/tmp2nkg9m9a/multiqc_data' to '/home/meghana/nf-work/bd/55d98e21154516c1028ac76b93770a/multiqc_report_data'
+[2026-07-06 20:31:46,917] multiqc                                            [DEBUG  ]  Full report path: /home/meghana/nf-work/bd/55d98e21154516c1028ac76b93770a/multiqc_report.html
+[2026-07-06 20:31:47,104] multiqc                                            [INFO   ]  MultiQC complete

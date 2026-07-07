@@ -1,0 +1,12 @@
+# Program:featureCounts v2.0.6; Command:"featureCounts" "-T" "2" "-a" "annotation.gtf" "-o" "counts.txt" "-s" "0" "salt_stress_rep2.sorted.bam" "control_rep1.sorted.bam" "control_rep2.sorted.bam" "salt_stress_rep1.sorted.bam" "control_rep3.sorted.bam" "salt_stress_rep3.sorted.bam" 
+Geneid	Chr	Start	End	Strand	Length	salt_stress_rep2.sorted.bam	control_rep1.sorted.bam	control_rep2.sorted.bam	salt_stress_rep1.sorted.bam	control_rep3.sorted.bam	salt_stress_rep3.sorted.bam
+SOS1	SOS1	1	1200	+	1200	996	158	133	785	160	890
+HKT1	HKT1	1	900	+	900	109	896	1015	115	849	121
+RD29A	RD29A	1	1000	+	1000	350	349	397	458	342	390
+ACT2	ACT2	1	1100	+	1100	511	588	576	601	596	545
+GAPDH	GAPDH	1	1000	+	1000	745	674	775	668	852	842
+UBQ10	UBQ10	1	700	+	700	255	288	269	259	340	270
+EF1A	EF1A	1	1300	+	1300	917	823	968	930	730	730
+TUB4	TUB4	1	950	+	950	492	477	518	555	481	458
+PP2A	PP2A	1	850	+	850	719	642	583	678	704	599
+RBCS	RBCS	1	750	+	750	405	453	495	495	408	511

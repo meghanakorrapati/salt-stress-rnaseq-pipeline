@@ -1,0 +1,89 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2024-11-25T09:14:51+0000 :/opt/conda/conda-bld/star_1732525954305/work/source
+##### Command Line:
+/home/meghana/nf-work/conda/env-a3386dc590b29f08de5eb102140151bf/bin/STAR-avx2 --runMode genomeGenerate --genomeDir star_index --genomeFastaFiles genome.fa --sjdbGTFfile annotation.gtf --sjdbOverhang 74 --genomeSAindexNbases 5 --runThreadN 2
+##### Initial USER parameters from Command Line:
+###### All USER parameters from Command Line:
+runMode                       genomeGenerate        ~RE-DEFINED
+genomeDir                     star_index     ~RE-DEFINED
+genomeFastaFiles              genome.fa        ~RE-DEFINED
+sjdbGTFfile                   annotation.gtf     ~RE-DEFINED
+sjdbOverhang                  74     ~RE-DEFINED
+genomeSAindexNbases           5     ~RE-DEFINED
+runThreadN                    2     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runMode                           genomeGenerate   
+runThreadN                        2
+genomeDir                         star_index
+genomeFastaFiles                  genome.fa   
+genomeSAindexNbases               5
+sjdbGTFfile                       annotation.gtf
+sjdbOverhang                      74
+
+-------------------------------
+##### Final effective command line:
+/home/meghana/nf-work/conda/env-a3386dc590b29f08de5eb102140151bf/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 2   --genomeDir star_index   --genomeFastaFiles genome.fa      --genomeSAindexNbases 5   --sjdbGTFfile annotation.gtf   --sjdbOverhang 74
+----------------------------------------
+
+Number of fastq files for each mate = 1
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+--genomeDir directory exists and will be overwritten: star_index/
+Jul 06 20:29:52 ... starting to generate Genome files
+genome.fa : chr # 0  "SOS1" chrStart: 0
+genome.fa : chr # 1  "HKT1" chrStart: 262144
+genome.fa : chr # 2  "RD29A" chrStart: 524288
+genome.fa : chr # 3  "ACT2" chrStart: 786432
+genome.fa : chr # 4  "GAPDH" chrStart: 1048576
+genome.fa : chr # 5  "UBQ10" chrStart: 1310720
+genome.fa : chr # 6  "EF1A" chrStart: 1572864
+genome.fa : chr # 7  "TUB4" chrStart: 1835008
+genome.fa : chr # 8  "PP2A" chrStart: 2097152
+genome.fa : chr # 9  "RBCS" chrStart: 2359296
+Chromosome sequence lengths: 
+SOS1	1200
+HKT1	900
+RD29A	1000
+ACT2	1100
+GAPDH	1000
+UBQ10	700
+EF1A	1300
+TUB4	950
+PP2A	850
+RBCS	750
+Genome sequence total length = 9750
+Genome size with padding = 2621440
+Jul 06 20:29:52 ..... processing annotations GTF
+Processing pGe.sjdbGTFfile=annotation.gtf, found:
+		10 transcripts
+		10 exons (non-collapsed)
+		0 collapsed junctions
+Total junctions: 0
+Jul 06 20:29:52 ..... finished GTF processing
+
+Estimated genome size with padding and SJs: total=genome+SJ=151621440 = 2621440 + 149000000
+GstrandBit=32
+Number of SA indices: 19500
+Jul 06 20:29:52 ... starting to sort Suffix Array. This may take a long time...
+Number of chunks: 1;   chunks size limit: 156000 bytes
+Jul 06 20:29:52 ... sorting Suffix Array chunks and saving them to disk...
+Writing 156000 bytes into star_index//SA_0 ; empty space on disk = 1011035795456 bytes ... done
+Jul 06 20:29:52 ... loading chunks from disk, packing SA...
+Jul 06 20:29:52 ... finished generating suffix array
+Jul 06 20:29:52 ... generating Suffix Array index
+Jul 06 20:29:52 ... completed Suffix Array index
+Jul 06 20:29:52   Finished preparing junctions
+Jul 06 20:29:52 ..... finished inserting junctions into genome
+Jul 06 20:29:52 ... writing Genome to disk ...
+Writing 2621440 bytes into star_index//Genome ; empty space on disk = 1011035787264 bytes ... done
+SA size in bytes: 80441
+Jul 06 20:29:52 ... writing Suffix Array to disk ...
+Writing 80441 bytes into star_index//SA ; empty space on disk = 1011033165824 bytes ... done
+Jul 06 20:29:52 ... writing SAindex to disk
+Writing 8 bytes into star_index//SAindex ; empty space on disk = 1011033083904 bytes ... done
+Writing 48 bytes into star_index//SAindex ; empty space on disk = 1011033083904 bytes ... done
+Writing 5971 bytes into star_index//SAindex ; empty space on disk = 1011033079808 bytes ... done
+Jul 06 20:29:52 ..... finished successfully
+DONE: Genome generation, EXITING
